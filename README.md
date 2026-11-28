@@ -5,6 +5,8 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2512.06443-b31b1b.svg)](https://dl.acm.org/doi/10.1145/3745756.3809200)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Collection-blue)](https://huggingface.co/collections/XXXXyu/vlutcpp)
 
+> Check out our latest work on LLM quantization-aware distillation. [SteerDistill](https://air-embodied-brain.github.io/SteerDistill) makes quantized LLMs act reliably as agents.
+
 vlut.cpp (lookup table-based) vs. [llama.cpp](https://github.com/ggml-org/llama.cpp) (dequantization-based) running [Llama3-8B-1.58-100B-tokens](https://huggingface.co/HF1BitLLM/Llama3-8B-1.58-100B-tokens) on Intel Core Ultra 7 258V (see [run_batched_decode.sh](evaluation/demo/run_batched_decode.sh)):
 
 https://github.com/user-attachments/assets/d38908fb-a5f4-4a48-ba44-373057c3de39
@@ -15,7 +17,8 @@ vlut.cpp vs. [llama.cpp](https://github.com/ggml-org/llama.cpp) vs. [T-MAC](http
 
 ## News
 
-- [ Jun. 2026 ] Our paper [Vec-LUT](https://dl.acm.org/doi/10.1145/3745756.3809200) received the Best Paper Award Runner-up at ACM MobiSys 2026. Congrats and thanks to co-authors! [ [Slides](./media/veclut_slides_mobisys_2026.pdf) ]
+- **2026-11:** Our new paper on LLM quantization-aware distillation, [SteerDistill](https://air-embodied-brain.github.io/SteerDistill) is released. We recover the agentic capabilities of quantized LLMs via closed-loop teacher steering, so they can reliably act in real-world tasks.
+- **2026-06:** Our paper [Vec-LUT](https://dl.acm.org/doi/10.1145/3745756.3809200) has received the **Best Paper Award Runner-Up** at ACM MobiSys 2026. Congrats and thanks to co-authors! We have also uploaded the conference [slides](./media/veclut_slides_mobisys_2026.pdf).
 
 ## Introduction
 
