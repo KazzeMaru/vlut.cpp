@@ -2,6 +2,8 @@
 
 本组系统实现基线与运行方法：[中文交接说明](reproduction/README.md)。分支：`codex/system-baseline`。
 
+下游组员请先阅读[完整交付说明](reproduction/HANDOFF.md)和[本地验收报告](reproduction/ACCEPTANCE.md)。
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3745756.3809200-blue)](https://doi.org/10.1145/3745756.3809200)
 [![arXiv](https://img.shields.io/badge/arXiv-2512.06443-b31b1b.svg)](https://dl.acm.org/doi/10.1145/3745756.3809200)

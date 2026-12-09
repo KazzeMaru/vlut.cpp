@@ -1,5 +1,7 @@
 # Vec-LUT 系统实现与交接
 
+最新交付入口：[下游交付说明](HANDOFF.md)、[本地验收报告](ACCEPTANCE.md)。固定交接标签为 `system-handoff-v2`；下文 `system-baseline-v1.1` 保留第一轮验收记录。
+
 ## 论文与代码来源
 
 - 论文：**Vec-LUT: Vector Table Lookup for Parallel Ultra-Low-Bit LLM Inference on Edge Devices**。

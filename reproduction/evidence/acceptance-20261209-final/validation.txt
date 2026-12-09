@@ -1,0 +1,4 @@
+pp=32 tg=0: 205.85 tokens/s
+pp=128 tg=0: 291.39 tokens/s
+pp=0 tg=16: 14.34 tokens/s
+PASS: logs and benchmark workloads validated (functional smoke check only).

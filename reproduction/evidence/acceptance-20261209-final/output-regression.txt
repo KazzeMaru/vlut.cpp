@@ -1,0 +1,1 @@
+PASS: generated text matches the previous baseline for identical prompt, seed 42 and temperature 0. This is a regression check, not a factual accuracy evaluation.

@@ -1,0 +1,133 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+build: 6 (621ad0c) with cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 for x86_64-linux-gnu
+llama_model_loader: loaded meta data with 37 key-value pairs and 291 tensors from models/falcon3-1b/ggml-model-I2_V_4.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = llama
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                               general.name str              = Falcon3 1B Instruct 1.58bit
+llama_model_loader: - kv   3:                           general.finetune str              = Instruct-1.58bit
+llama_model_loader: - kv   4:                           general.basename str              = Falcon3
+llama_model_loader: - kv   5:                         general.size_label str              = 1B
+llama_model_loader: - kv   6:                            general.license str              = other
+llama_model_loader: - kv   7:                       general.license.name str              = falcon-llm-license
+llama_model_loader: - kv   8:                       general.license.link str              = https://falconllm.tii.ae/falcon-terms...
+llama_model_loader: - kv   9:                   general.base_model.count u32              = 1
+llama_model_loader: - kv  10:                  general.base_model.0.name str              = Falcon3 1B Instruct
+llama_model_loader: - kv  11:          general.base_model.0.organization str              = Tiiuae
+llama_model_loader: - kv  12:              general.base_model.0.repo_url str              = https://huggingface.co/tiiuae/Falcon3...
+llama_model_loader: - kv  13:                               general.tags arr[str,2]       = ["bitnet", "falcon3"]
+llama_model_loader: - kv  14:                          llama.block_count u32              = 18
+llama_model_loader: - kv  15:                       llama.context_length u32              = 8192
+llama_model_loader: - kv  16:                     llama.embedding_length u32              = 2048
+llama_model_loader: - kv  17:                  llama.feed_forward_length u32              = 8192
+llama_model_loader: - kv  18:                 llama.attention.head_count u32              = 8
+llama_model_loader: - kv  19:              llama.attention.head_count_kv u32              = 4
+llama_model_loader: - kv  20:                       llama.rope.freq_base f32              = 1000042.000000
+llama_model_loader: - kv  21:     llama.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  22:                 llama.attention.key_length u32              = 256
+llama_model_loader: - kv  23:               llama.attention.value_length u32              = 256
+llama_model_loader: - kv  24:                           llama.vocab_size u32              = 131072
+llama_model_loader: - kv  25:                 llama.rope.dimension_count u32              = 256
+llama_model_loader: - kv  26:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  27:                         tokenizer.ggml.pre str              = falcon3
+llama_model_loader: - kv  28:                      tokenizer.ggml.tokens arr[str,131072]  = [">>TITLE<<", ">>ABSTRACT<<", ">>INTR...
+llama_model_loader: - kv  29:                  tokenizer.ggml.token_type arr[i32,131072]  = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, ...
+llama_model_loader: - kv  30:                      tokenizer.ggml.merges arr[str,128810]  = ["N E", "Ġ Ġ", "Ġ t", "Ġ a", "> >...
+llama_model_loader: - kv  31:                tokenizer.ggml.eos_token_id u32              = 11
+llama_model_loader: - kv  32:            tokenizer.ggml.padding_token_id u32              = 2023
+llama_model_loader: - kv  33:                    tokenizer.chat_template str              = {%- if tools %}\n{{- '<|system|>\n' }}...
+llama_model_loader: - kv  34:            tokenizer.ggml.add_space_prefix bool             = false
+llama_model_loader: - kv  35:               general.quantization_version u32              = 2
+llama_model_loader: - kv  36:                          general.file_type u32              = 39
+llama_model_loader: - type  f32:  163 tensors
+llama_model_loader: - type q4_K:    1 tensors
+llama_model_loader: - type q6_K:    1 tensors
+llama_model_loader: - type i2_v_4:  126 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = unknown, may not work
+print_info: file size   = 624.29 MiB (3.14 BPW) 
+load: special tokens cache size = 2024
+load: token to piece cache size = 0.8741 MB
+print_info: arch             = llama
+print_info: vocab_only       = 0
+print_info: n_ctx_train      = 8192
+print_info: n_embd           = 2048
+print_info: n_layer          = 18
+print_info: n_head           = 8
+print_info: n_head_kv        = 4
+print_info: n_rot            = 256
+print_info: n_swa            = 0
+print_info: n_embd_head_k    = 256
+print_info: n_embd_head_v    = 256
+print_info: n_gqa            = 2
+print_info: n_embd_k_gqa     = 1024
+print_info: n_embd_v_gqa     = 1024
+print_info: f_norm_eps       = 0.0e+00
+print_info: f_norm_rms_eps   = 1.0e-06
+print_info: f_clamp_kqv      = 0.0e+00
+print_info: f_max_alibi_bias = 0.0e+00
+print_info: f_logit_scale    = 0.0e+00
+print_info: n_ff             = 8192
+print_info: n_expert         = 0
+print_info: n_expert_used    = 0
+print_info: causal attn      = 1
+print_info: pooling type     = 0
+print_info: rope type        = 0
+print_info: rope scaling     = linear
+print_info: freq_base_train  = 1000042.0
+print_info: freq_scale_train = 1
+print_info: n_ctx_orig_yarn  = 8192
+print_info: rope_finetuned   = unknown
+print_info: ssm_d_conv       = 0
+print_info: ssm_d_inner      = 0
+print_info: ssm_d_state      = 0
+print_info: ssm_dt_rank      = 0
+print_info: ssm_dt_b_c_rms   = 0
+print_info: model type       = ?B
+print_info: model params     = 1.67 B
+print_info: general.name     = Falcon3 1B Instruct 1.58bit
+print_info: vocab type       = BPE
+print_info: n_vocab          = 131072
+print_info: n_merges         = 128810
+print_info: BOS token        = 11 '<|endoftext|>'
+print_info: EOS token        = 11 '<|endoftext|>'
+print_info: EOT token        = 11 '<|endoftext|>'
+print_info: PAD token        = 2023 '<|pad|>'
+print_info: LF token         = 2150 'Ä'
+print_info: EOG token        = 11 '<|endoftext|>'
+print_info: max token length = 256
+load_tensors:   CPU_Mapped model buffer size =   624.29 MiB
+llama_init_from_model: n_seq_max     = 4
+llama_init_from_model: n_ctx         = 128
+llama_init_from_model: n_ctx_per_seq = 32
+llama_init_from_model: n_batch       = 32
+llama_init_from_model: n_ubatch      = 32
+llama_init_from_model: flash_attn    = 0
+llama_init_from_model: freq_base     = 1000042.0
+llama_init_from_model: freq_scale    = 1
+llama_init_from_model: n_ctx_per_seq (32) < n_ctx_train (8192) -- the full capacity of the model will not be utilized
+llama_kv_cache_init: kv_size = 128, offload = 1, type_k = 'f16', type_v = 'f16', n_layer = 18, can_shift = 1
+llama_kv_cache_init:        CPU KV buffer size =     9.00 MiB
+llama_init_from_model: KV self size  =    9.00 MiB, K (f16):    4.50 MiB, V (f16):    4.50 MiB
+llama_init_from_model:        CPU  output buffer size =     2.00 MiB
+llama_init_from_model:        CPU compute buffer size =    16.25 MiB
+llama_init_from_model: graph nodes  = 708
+llama_init_from_model: graph splits = 1
+
+main: n_predict = 32, n_ctx = 128, n_batch = 32, n_parallel = 4, n_kv_req = 113
+[2J[Hmain: generating 4 sequences with falcon3-1b/ggml-model-I2_V_4.gguf
+
+[1m[38;5;69m▸  0 │[0m Once upon a time
+[1m[38;5;169m▸  1 │[0m Once upon a time
+[1m[38;5;71m▸  2 │[0m Once upon a time
+[1m[38;5;179m▸  3 │[0m Once upon a time
+[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m [K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m,[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m [K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m ,[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m ,[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the [K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 2[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man,[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century,[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold [K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold ,[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers [K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers ,[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation,[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time [K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time ,[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the rich[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man,[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it [K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils,[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the rich and[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man, and[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it ,[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils, that[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the rich and the[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man, and a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it , for[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils, that were[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the rich and the poor[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man, and a man[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it , for fear[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils, that were about[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the rich and the poor [K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man, and a man was[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it , for fear of[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils, that were about to[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the rich and the poor ,[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man, and a man was a[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it , for fear of the[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils, that were about to be[K[1B[4A[1m[38;5;69m▸  0 │[0m [2mOnce upon a time[0m , when there was a great deal of gold , the kings of a time , the rich and the poor , the[K[4B[3A[1m[38;5;169m▸  1 │[0m [2mOnce upon a time[0m, when a man was a man, but a time of a woman was a time of a man, and a man was a man[K[3B[2A[1m[38;5;71m▸  2 │[0m [2mOnce upon a time[0m , when he was near the peak of his powers , and not many people knew about it , for fear of the unknown[K[2B[1A[1m[38;5;179m▸  3 │[0m [2mOnce upon a time[0m in the 20th century, there was a great nation, that fought against the great evils, that were about to be unleashed[K[1B
+main: decoded 108 tokens in 2.69 s, speed: 40.17 t/s
+
+llama_perf_sampler_print:    sampling time =       9.13 ms /   112 runs   (    0.08 ms per token, 12271.28 tokens per second)
+llama_perf_context_print:        load time =   21668.60 ms
+llama_perf_context_print: prompt eval time =    2627.26 ms /   113 tokens (   23.25 ms per token,    43.01 tokens per second)
+llama_perf_context_print:        eval time =       0.00 ms /     1 runs   (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:       total time =   24355.71 ms /   114 tokens
