@@ -7,7 +7,9 @@ revision=main
 url="https://huggingface.co/XXXXyu/Falcon3-1B-Instruct-1.58bit-vlut-gguf/resolve/${revision}/ggml-model-I2_V_4.gguf"
 threads=${THREADS:-4}
 out=${RESULTS_DIR:-reproduction/results/$(date +%Y%m%d-%H%M%S)}
-mkdir -p "$(dirname "$model")" "$out"
+mkdir -p "$(dirname "$model")" "$(dirname "$out")"
+# Each run gets a new evidence directory; an old PASS must never survive a failed rerun.
+mkdir "$out"
 for tool in cmake g++ curl sha256sum timeout python3; do command -v "$tool" >/dev/null || { echo "Missing dependency: $tool" >&2; exit 1; }; done
 if [[ ! -f "$model" ]]; then
     curl -fL --retry 3 -o "$model.part" "$url"
