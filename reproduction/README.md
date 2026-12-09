@@ -14,17 +14,19 @@
 
 ## 环境与一键运行
 
-已使用 Windows 的 Ubuntu 24.04 WSL2、Intel Core Ultra 9 275HX、GCC 13.3.0 编译。WSL 可用内存约 7.5 GiB。计算使用 CPU，默认 4 线程。Linux/WSL 环境需要 `git`、`build-essential`、`cmake`、`curl`、`coreutils`。
+已使用 Windows 的 Ubuntu 24.04 WSL2、Intel Core Ultra 9 275HX、GCC 13.3.0 编译。WSL 可用内存约 7.5 GiB。计算使用 CPU，默认 4 线程。Linux/WSL 环境需要 `git`、`build-essential`、`cmake`、`curl`、`coreutils`、`python3`。
 
 ```bash
 # 在 Ubuntu/WSL 终端执行；缺少依赖时先执行下面一行
-sudo apt-get update && sudo apt-get install -y git build-essential cmake curl
+sudo apt-get update && sudo apt-get install -y git build-essential cmake curl python3
 git clone -b codex/system-baseline https://github.com/KazzeMaru/vlut.cpp.git
 cd vlut.cpp
 bash reproduction/run.sh
 ```
 
 脚本校验模型 SHA256、编译 CPU 程序、生成 32 token、运行四路并行生成，并重复三次测量 32/128 token Prefill 与 16 token Decode。任何步骤失败都会停止，不输出 PASS。结果保存在带时间戳的目录。首次下载约 629 MiB，编译和模型加载需要数分钟。
+
+已编译且源码未改动时，可用 `SKIP_BUILD=1 bash reproduction/run.sh` 重跑功能与性能检查。改过内核后必须重新构建。
 
 模型为作者预转换的 Falcon3-1B-Instruct-1.58bit，格式 `I2_V_4`。模型名称中的 1B 与加载器统计的 1.67B 参数数不同，记录时保留模型原名和日志统计，不改写数据。SHA256：`6eb67473189b8b6d1a02cdc723b2f284b0e247eba27619c46117fd2d592c6b94`。权重不提交 Git；脚本从作者 Hugging Face 仓库下载并校验。若上游文件发生变化，校验失败时应检查版本，不能直接绕过。
 
