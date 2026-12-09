@@ -34,6 +34,18 @@ Windows 当前本地目录是 `C:\Users\31794\Documents\ChatGPT\普适计算\vlu
 
 ## 交接验收与范围
 
+2026-12-09 已完成本机功能验收。原始记录见 [evidence/20261209](evidence/20261209)。首先完成完整编译，随后以 `SKIP_BUILD=1` 执行定稿后的推理和基准脚本，结果校验通过。基准使用 4 CPU 线程、GPU layers=0，每项 3 次。未固定物理 P 核，WSL 和其他进程会影响性能，因此以下仅作为当前机器的功能基线。
+
+| 检查 | 实测结果 |
+| --- | --- |
+| 单路生成 | 成功生成 32 token，加载 126 个 i2_v_4 张量 |
+| 四路并行生成 | 共解码 108 token，约 37.69 token/s（四路总吞吐） |
+| Prefill 32 token | 141.59 ± 5.87 token/s |
+| Prefill 128 token | 163.96 ± 22.94 token/s |
+| Decode 16 token | 14.30 ± 0.53 token/s |
+
+表中 ± 为 `llama-bench` 输出的标准差。固定交接标签：`system-baseline-v1`。日志里的 `file type = unknown, may not work` 来自上游通用格式描述；本次仍正确枚举了 i2_v_4 权重并完成执行。批量程序的通用单 token eval 计时可能显示 inf，四路吞吐应读取其 `decoded ... speed` 行。以上均不表示已经完成准确率或数值等价验证。
+
 1. `status.txt` 必须显示 PASS；查看原始 `generation.log` 和 `batched.log`，确认实际产生输出。
 2. 加载日志应出现 `i2_v_4` 张量，运行配置必须为 CPU。源代码为该类型分派到 `ggml_gemm_i2v4_i8v_lut`。
 3. `benchmark.json` 是本机基线数据，不是论文加速比，也不能单独证明数值正确性或任务准确率。
