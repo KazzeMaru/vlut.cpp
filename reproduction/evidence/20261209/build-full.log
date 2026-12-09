@@ -1,0 +1,38 @@
+[  0%] Generating build details from Git
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+[  0%] Building CXX object common/CMakeFiles/build_info.dir/build-info.cpp.o
+[  0%] Built target build_info
+[ 15%] Built target ggml-base
+[ 38%] Built target ggml-cpu
+[ 42%] Built target ggml
+[ 76%] Built target llama
+[ 80%] Linking CXX static library libcommon.a
+[ 96%] Built target common
+[100%] Linking CXX executable ../../bin/llama-cli
+[100%] Built target llama-cli
+[  0%] Built target build_info
+[ 15%] Built target ggml-base
+[ 38%] Built target ggml-cpu
+[ 42%] Built target ggml
+[ 76%] Built target llama
+[ 96%] Built target common
+[100%] Linking CXX executable ../../bin/llama-bench
+[100%] Built target llama-bench
+[  0%] Built target build_info
+[ 15%] Built target ggml-base
+[ 38%] Built target ggml-cpu
+[ 42%] Built target ggml
+[ 76%] Built target llama
+[ 96%] Built target common
+[100%] Linking CXX executable ../../bin/llama-batched
+[100%] Built target llama-batched
+[  0%] Built target build_info
+[ 15%] Built target ggml-base
+[ 38%] Built target ggml-cpu
+[ 42%] Built target ggml
+[ 76%] Built target llama
+[ 96%] Built target common
+gmake[3]: Warning: File 'tests/CMakeFiles/test-vlut-gemm.dir/compiler_depend.make' has modification time 0.28 s in the future
+[ 96%] Linking CXX executable ../bin/test-vlut-gemm
+gmake[3]: warning:  Clock skew detected.  Your build may be incomplete.
+[100%] Built target test-vlut-gemm

@@ -44,7 +44,7 @@ Windows 当前本地目录是 `C:\Users\31794\Documents\ChatGPT\普适计算\vlu
 | Prefill 128 token | 163.96 ± 22.94 token/s |
 | Decode 16 token | 14.30 ± 0.53 token/s |
 
-表中 ± 为 `llama-bench` 输出的标准差。固定交接标签：`system-baseline-v1`。日志里的 `file type = unknown, may not work` 来自上游通用格式描述；本次仍正确枚举了 i2_v_4 权重并完成执行。批量程序的通用单 token eval 计时可能显示 inf，四路吞吐应读取其 `decoded ... speed` 行。以上均不表示已经完成准确率或数值等价验证。
+表中 ± 为 `llama-bench` 输出的标准差。固定交接标签：`system-baseline-v1.1`。日志里的 `file type = unknown, may not work` 来自上游通用格式描述；本次仍正确枚举了 i2_v_4 权重并完成执行。批量程序的通用单 token eval 计时可能显示 inf，四路吞吐应读取其 `decoded ... speed` 行。以上均不表示已经完成准确率或数值等价验证。
 
 1. `status.txt` 必须显示 PASS；查看原始 `generation.log` 和 `batched.log`，确认实际产生输出。
 2. 加载日志应出现 `i2_v_4` 张量，运行配置必须为 CPU。源代码为该类型分派到 `ggml_gemm_i2v4_i8v_lut`。
